@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Analiza Poezije - Quiz</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Roboto', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #89f7fe, #66a6ff);
+      color: #333;
+    }
+    header {
+      background-color: rgba(0,0,0,0.6);
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    header p {
+      margin: 10px 0 0;
+      font-size: 1.2rem;
+    }
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    .card {
+      background-color: rgba(255,255,255,0.9);
+      border-radius: 15px;
+      padding: 20px;
+      margin-bottom: 30px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      transition: transform 0.2s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    .card h2 {
+      color: #2a4d69;
+      margin-top: 0;
+    }
+    .question {
+      margin: 15px 0;
+    }
+    .question input[type="text"] {
+      width: 100%;
+      padding: 8px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      margin-top: 5px;
+    }
+    .question label {
+      font-weight: bold;
+    }
+    button {
+      background-color: #2a4d69;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      font-size: 1rem;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+    button:hover {
+      background-color: #1c314f;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Analiza Poezije - Quiz</h1>
+  <p>Afan Mađun & Emir Boudellaa</p>
+</header>
+
+<div class="container">
+
+  <!-- Čudotvorno drvo -->
+  <div class="card">
+    <h2>Čudotvorno drvo</h2>
+    <p>Pjesma simbolizira nadu, vjeru i razočaranje kroz lik drveta.</p>
+
+    <div class="question">
+      <label>1. Koji je osnovni motiv pjesme?</label><br>
+      <input type="radio" name="cd1" value="1"> Drvo<br>
+      <input type="radio" name="cd1" value="0"> Noć<br>
+      <input type="radio" name="cd1" value="0"> Zvijezde
+    </div>
+
+    <div class="question">
+      <label>2. Kojom stilskom figurom drvo ima ljudske osobine?</label><br>
+      <input type="radio" name="cd2" value="1"> Personifikacija<br>
+      <input type="radio" name="cd2" value="0"> Hiperbola<br>
+      <input type="radio" name="cd2" value="0"> Poređenje
+    </div>
+
+    <div class="question">
+      <label>3. Kojom vrstom stiha je pjesma pisana?</label><br>
+      <input type="radio" name="cd3" value="1"> Slobodni stih<br>
+      <input type="radio" name="cd3" value="0"> Deseterac<br>
+      <input type="radio" name="cd3" value="0"> Vezani stih
+    </div>
+  </div>
+
+  <!-- Ne mjerim više vrijeme na sate -->
+  <div class="card">
+    <h2>Sreća</h2>
+    <p>Ljubavna pjesma u kojoj je voljena osoba mjera vremena.</p>
+
+    <div class="question">
+      <label>4. Kojeg je tipa ova pjesma?</label><br>
+      <input type="radio" name="nm1" value="1"> Ljubavna<br>
+      <input type="radio" name="nm1" value="0"> Rodoljubiva<br>
+      <input type="radio" name="nm1" value="0"> Socijalna
+    </div>
+
+    <div class="question">
+      <label>5. Koliko stihova ima pjesma?</label><br>
+      <input type="radio" name="nm2" value="1"> 12<br>
+      <input type="radio" name="nm2" value="0"> 8<br>
+      <input type="radio" name="nm2" value="0"> 16
+    </div>
+
+    <div class="question">
+      <label>6. Koja je vrsta rime?</label><br>
+      <input type="radio" name="nm3" value="1"> Ukrštena<br>
+      <input type="radio" name="nm3" value="0"> Parna<br>
+      <input type="radio" name="nm3" value="0"> Nema rime
+    </div>
+  </div>
+
+  <!-- Govori tiho -->
+  <div class="card">
+    <h2>Govori tiho</h2>
+    <p>Pjesma o tišini, tuzi i poštovanju prema prirodi i Bogu.</p>
+
+    <div class="question">
+      <label>7. Koja se rečenica ponavlja u pjesmi?</label><br>
+      <input type="radio" name="gt1" value="1"> Govori tiho<br>
+      <input type="radio" name="gt1" value="0"> Govori glasno<br>
+      <input type="radio" name="gt1" value="0"> Slušaj noć
+    </div>
+
+    <div class="question">
+      <label>8. Koji je osnovni motiv pjesme?</label><br>
+      <input type="radio" name="gt2" value="1"> Tišina<br>
+      <input type="radio" name="gt2" value="0"> Ljubav<br>
+      <input type="radio" name="gt2" value="0"> Rat
+    </div>
+
+    <div class="question">
+      <label>9. Kojom stilskom figurom se ponavlja početak stiha?</label><br>
+      <input type="radio" name="gt3" value="1"> Anafora<br>
+      <input type="radio" name="gt3" value="0"> Metafora<br>
+      <input type="radio" name="gt3" value="0"> Ironija
+    </div>
+  </div>
+
+  <button onclick="izracunajRezultat()">Provjeri rezultat</button>
+  <h2 id="rezultat"></h2>
+</div>
+
+<script>
+function izracunajRezultat() {
+  let ukupno = 0;
+  document.querySelectorAll('input[type=radio]:checked').forEach(el => {
+    ukupno += Number(el.value);
+  });
+  document.getElementById('rezultat').innerText = "Rezultat: " + ukupno + " / 9 tačnih odgovora";
+}
+</script>
+
+</body>
+</html>
